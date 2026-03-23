@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aman Badodiya — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <div class="logo-badge">AB</div>
+      <span class="logo-text">Aman Badodiya</span>
+    </div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-grid"></div>
+    <div class="hero-content">
+      <div class="hero-chip">Available for opportunities</div>
+      <h1 class="hero-name">Aman Badodiya</h1>
+      <p class="hero-sub">BCA 2nd Year Student</p>
+      <p class="hero-role">✦ Aspiring Full Stack Developer ✦</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-glow">📬 Contact Me</a>
+        <a href="#skills"  class="btn-ghost">🚀 View Skills</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-inner">
+      <div class="section-eyebrow">Who am I</div>
+      <h2 class="section-title">About Me</h2>
+      <div class="section-line"></div>
+
+      <div class="about-card">
+        <div class="avatar-wrap">
+          <div class="avatar">🧑‍💻</div>
+          <div class="avatar-ring"></div>
+        </div>
+        <div class="about-body">
+
+          <!-- ✏️ Yaha jo bhi likho — voice wohi bolegi -->
+          <div id="about-text">
+            <p>Hello! My name is <strong>Aman Badodiya</strong>. I am a
+              <strong>BCA 2nd year student</strong> with a strong interest in
+              Software Development and Web Technologies.</p>
+            <p>Currently I am learning <strong>Core Java</strong>,
+              <strong>HTML</strong> and <strong>CSS</strong>.</p>
+            <p>My goal is to become a <strong>Full Stack Developer</strong>
+              and build efficient web applications.</p>
+          </div>
+
+          <!-- Voice Selector -->
+          <div class="voice-box">
+            <p class="voice-label">🎙️ Voice chuno:</p>
+            <div class="voice-list" id="voiceList"></div>
+
+            <button class="play-btn" id="btn-about" onclick="play('about')">
+              <span class="p-icon">▶</span>
+              <span class="p-waves">
+                <span></span><span></span><span></span><span></span><span></span>
+              </span>
+              <span class="p-text">Play with AI Voice</span>
+            </button>
+            <p class="p-status" id="status-about">"Riya" voice select hua — Play dabao</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills ">
+    <div class="section-inner ">
+      <div class="section-eyebrow">What I know</div>
+      <h2 class="section-title">Skills</h2>
+      <div class="section-line"></div>
+
+      <!-- ✏️ Yaha jo bhi add/change karo — voice wohi bolegi -->
+      <div class="skills-grid" id="skills-text">
+        <div class="skill-card">
+          <span class="sk-icon">☕</span>
+          <span class="sk-name">Core Java</span>
+          <div class="sk-bar"><div style="width:75%"></div></div>
+          <span class="sk-pct">50%</span>
+        </div>
+        <div class="skill-card">
+          <span class="sk-icon">🌐</span>
+          <span class="sk-name">HTML</span>
+          <div class="sk-bar"><div style="width:85%"></div></div>
+          <span class="sk-pct">75%</span>
+        </div>
+        <div class="skill-card">
+          <span class="sk-icon">🎨</span>
+          <span class="sk-name">CSS</span>
+          <div class="sk-bar"><div style="width:80%"></div></div>
+          <span class="sk-pct">60%</span>
+        </div>
+        <div class="skill-card">
+          <span class="sk-icon">💻</span>
+          <span class="sk-name">VS Code</span>
+          <div class="sk-bar"><div style="width:90%"></div></div>
+          <span class="sk-pct">60%</span>
+        </div>
+        <div class="skill-card">
+          <span class="sk-icon">🐙</span>
+          <span class="sk-name">Git & GitHub</span>
+          <div class="sk-bar"><div style="width:70%"></div></div>
+          <span class="sk-pct">65%</span>
+        </div>
+      </div>
+
+      <div class="center-play">
+        <button class="play-btn" id="btn-skills" onclick="play('skills')">
+          <span class="p-icon">▶</span>
+          <span class="p-waves">
+            <span></span><span></span><span></span><span></span><span></span>
+          </span>
+          <span class="p-text">Listen to My Skills</span>
+        </button>
+        <p class="p-status" id="status-skills"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-inner">
+      <div class="section-eyebrow">Get in touch</div>
+      <h2 class="section-title">Contact</h2>
+      <div class="section-line"></div>
+
+      <!-- ✏️ Yaha jo bhi change karo — voice wohi bolegi -->
+      <div class="contact-grid" id="contact-text">
+        <div class="contact-card">
+          <div class="c-icon">📞</div>
+          <div>
+            <div class="c-label">Phone</div>
+            <a href="tel:+917987018341" class="c-val">+91 7987018341</a>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="c-icon">📍</div>
+          <div>
+            <div class="c-label">Location</div>
+            <div class="c-plain">Harda, Madhya Pradesh</div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="c-icon">📧</div>
+          <div>
+            <div class="c-label">Email</div>
+            <a href="mailto:amanb.bca2025@ssism.org" class="c-val">amanb.bca2025@ssism.org</a>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="c-icon">💼</div>
+          <div>
+            <div class="c-label">LinkedIn</div>
+            <a href="https://www.linkedin.com/in/amanbadodiya" target="_blank" rel="noreferrer" class="c-val">linkedin.com/in/amanbadodiya</a>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="c-icon">🐙</div>
+          <div>
+            <div class="c-label">GitHub</div>
+            <a href="https://github.com/amanbadodiya" target="_blank" rel="noreferrer" class="c-val">github.com/amanbadodiya</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="center-play">
+        <button class="play-btn" id="btn-contact" onclick="play('contact')">
+          <span class="p-icon">▶</span>
+          <span class="p-waves">
+            <span></span><span></span><span></span><span></span><span></span>
+          </span>
+          <span class="p-text">Listen to Contact Info</span>
+        </button>
+        <p class="p-status" id="status-contact"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Aman Badodiya</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
